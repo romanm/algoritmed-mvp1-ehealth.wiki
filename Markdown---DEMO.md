@@ -1,3 +1,4 @@
+Перевірка як виглядають приклади з:
 https://guides.github.com/features/mastering-markdown/#examples
 
 Headers:
