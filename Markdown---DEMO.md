@@ -61,3 +61,15 @@ function fancyAlert(arg) {
   }
 }
 ```
+wath with JSON with function
+```javascript
+{
+x:'y', 
+z:2,
+fn1:function fancyAlert(arg) {
+  if(arg) {
+    this.z = 5;
+  }
+}
+}
+```
