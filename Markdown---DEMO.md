@@ -53,3 +53,11 @@ Inline code:
 I think you should use an
 `<addr>` element here instead.
 JSON code samples `{x:'y', z:2}`
+or JaveScript
+```javascript
+function fancyAlert(arg) {
+  if(arg) {
+    $.facebox({div:'#foo'})
+  }
+}
+```
