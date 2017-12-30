@@ -52,3 +52,4 @@ Inline code:
 
 I think you should use an
 `<addr>` element here instead.
+JSON code samples `{x:'y', z:2}`
